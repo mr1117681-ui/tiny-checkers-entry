@@ -1,0 +1,5 @@
+node_modules/
+run-outputs/
+test-screenshots/
+*.log
+__pycache__/
